@@ -63,3 +63,7 @@ and enables A20 gate (for addressing more than 1Mb of memory)
 
 REFERENCIA:
 https://github.com/petroav/6.828/blob/master/lab/solutions/lab1.md
+
+
+When the BIOS finds a bootable floppy or hard disk, it loads the 512-byte boot sector into memory at physical addresses 0x7c00 through 0x7dff, and then uses a jmp instruction to set the CS:IP to 0000:7c00, passing control to the boot loader.
+
